@@ -28,9 +28,17 @@ pysess: error: the following arguments are required: command
 ```
 
 
-* successful kill should have some confirm
+* successful kill should have some confirmation, since now it is quiet:
 
 ```
 $ pysess kill l4aa
 $
 ```
+
+* Readme should have install instructions
+
+```
+uv tool install . # puts the package in its own virtualenv under ~/.local/share/uv/tools/pysess and links the pysess executable into ~/.local/bin.
+uv tool install --force . # reinstalls after changes
+uv tool install --editable . # installs in editable mode, so changes under src/ take effect without reinstalling.
+uv tool uninstall pysess
