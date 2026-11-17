@@ -7,7 +7,7 @@ $ pysess ps
 l4aa    pid=3591535     state=idle      idle=0.0s       vars=0
 ```
 
-the fractional 0.0s is also not user friendly.  
+the fractional 0.0s is also not user friendly, it should have "humanized" unit
 
 * `pysess ps` output should be column based, more like runagent
 
